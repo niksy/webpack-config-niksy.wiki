@@ -1,5 +1,6 @@
 ## Intro
 
+* https://github.com/rstacruz/webpack-tricks
 * http://survivejs.com/webpack/introduction/
 * https://github.com/ruanyf/webpack-demos
 * https://github.com/petehunt/webpack-howto
