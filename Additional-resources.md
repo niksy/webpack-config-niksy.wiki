@@ -20,6 +20,9 @@
 
 * https://medium.com/@okonetchnikov/long-term-caching-of-static-assets-with-webpack-1ecb139adb95#.yx0qgb24l
 * https://robertknight.github.io/posts/webpack-dll-plugins/
+* https://github.com/gdborton/webpack-parallel-uglify-plugin
+* https://github.com/mzgoddard/hard-source-webpack-plugin
+* https://engineering.bitnami.com/2016/11/15/optimizing-your-webpack-builds.html
 
 ## Testing
 
