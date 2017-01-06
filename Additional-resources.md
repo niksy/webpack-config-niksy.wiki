@@ -40,7 +40,6 @@
 * https://github.com/halt-hammerzeit/webpack-isomorphic-tools
 * https://github.com/vigneshshanmugam/optimize-js-plugin
 
-## Browserify support
+## HMR
 
-* https://github.com/webpack/transform-loader
-* https://github.com/hughsk/ify-loader
+* http://andrewhfarmer.com/webpack-hmr-tutorial/
