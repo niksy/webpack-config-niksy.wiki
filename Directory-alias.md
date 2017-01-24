@@ -12,3 +12,7 @@ module.exports = {
 	}
 };
 ```
+
+## References
+
+* https://github.com/webpack/webpack/issues/472
