@@ -15,4 +15,4 @@ module.exports = {
 
 ## References
 
-* https://github.com/webpack/webpack/issues/472
+* https://github.com/webpack/webpack/issues/472#issuecomment-55706013
