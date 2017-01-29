@@ -39,6 +39,7 @@
 * https://github.com/FormidableLabs/webpack-dashboard
 * https://github.com/halt-hammerzeit/webpack-isomorphic-tools
 * https://github.com/vigneshshanmugam/optimize-js-plugin
+* https://github.com/webdeveric/webpack-assets-manifest
 
 ## HMR
 
