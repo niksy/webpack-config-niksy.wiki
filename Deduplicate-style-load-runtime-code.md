@@ -1,3 +1,5 @@
+By default, style load runtime code is duplicated in every chunk that needs styles, but that is unecessary and that runtime code can be moved to either it’s own entry point or merged with bootstrap entry point.
+
 http://stackoverflow.com/questions/42293806/deduplicate-style-loader-and-css-loader-runtime-code
 
 ```js
