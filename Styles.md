@@ -1,6 +1,6 @@
 ## Tips
 
-* `url` and `import` properties of css-loader are not needed if you have Sass and PostCSS handle every asset resource.
+* `url` and `import` properties of css-loader are not needed (i.e. can be set to `false`) if you have Sass and PostCSS handle every asset resource.
 
 ## Coniguration
 
