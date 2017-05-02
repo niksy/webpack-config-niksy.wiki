@@ -1,3 +1,9 @@
+## Tips
+
+* `url` and `import` properties of css-loader are not needed if you have Sass and PostCSS handle every asset resource.
+
+## Coniguration
+
 * Extracts style to separate CSS file
 * Runs Sass and PostCSS
 * Outputs with `[contenthash]` for proper file revving and long-term caching
